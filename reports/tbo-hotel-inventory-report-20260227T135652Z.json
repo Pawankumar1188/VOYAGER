@@ -1,0 +1,1712 @@
+{
+  "summary": {
+    "countryCode": "IN",
+    "statesTargeted": 36,
+    "statesScanned": 36,
+    "statesWithNonEmptyInventory": 0,
+    "statesWithOnlyEmptyInventory": 36,
+    "windowsDaysFromToday": [
+      7,
+      30,
+      60
+    ],
+    "nightsPerSearch": 3,
+    "searchResponseTime": 12,
+    "maxWorkers": 10,
+    "scanDateUTC": "2026-02-27T13:56:52Z"
+  },
+  "nonEmptyStates": [],
+  "allStates": [
+    {
+      "state": "Andaman and Nicobar Islands",
+      "preferredCity": "Port Blair",
+      "cityNameUsed": "Port Blair,   Andaman And Nicobar",
+      "cityCode": "133556",
+      "hotelCodesSample": [
+        "1076073",
+        "1096098",
+        "1096101",
+        "1096120",
+        "1096129",
+        "1096131",
+        "1096132",
+        "1096134",
+        "1136470",
+        "1136472",
+        "1136475",
+        "1136487"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "preferredCity": "Visakhapatnam",
+      "cityNameUsed": "Vizag/Visakhapatnam,   Andhra Pradesh",
+      "cityCode": "142198",
+      "hotelCodesSample": [
+        "1013008",
+        "1013082",
+        "1040938",
+        "1095773",
+        "1096388",
+        "1096424",
+        "1096427",
+        "1096434",
+        "1096436",
+        "1096438",
+        "1096440",
+        "1120148"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "preferredCity": "Itanagar",
+      "cityNameUsed": "Itanagar,   Arunachal Pradesh",
+      "cityCode": "122732",
+      "hotelCodesSample": [
+        "1416539",
+        "1522383",
+        "1522616",
+        "1531566",
+        "1737198",
+        "1744423",
+        "1822848",
+        "1853247",
+        "1886998",
+        "1889875",
+        "5324989",
+        "6006951"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Assam",
+      "preferredCity": "Guwahati",
+      "cityNameUsed": "Guwahati,   Assam",
+      "cityCode": "121139",
+      "hotelCodesSample": [
+        "1077695",
+        "1077696",
+        "1077697",
+        "1096443",
+        "1096512",
+        "1096515",
+        "1096524",
+        "1096527",
+        "1096532",
+        "1096540",
+        "1096542",
+        "1096544"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Bihar",
+      "preferredCity": "Patna",
+      "cityNameUsed": "Patna,   Bihar",
+      "cityCode": "132429",
+      "hotelCodesSample": [
+        "1120152",
+        "1138230",
+        "1138232",
+        "1138239",
+        "1138243",
+        "1138248",
+        "1138251",
+        "1138261",
+        "1178862",
+        "1286364",
+        "1286366",
+        "1286368"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Chandigarh",
+      "preferredCity": "Chandigarh",
+      "cityNameUsed": "Chandigarh,   Chandigarh",
+      "cityCode": "114107",
+      "hotelCodesSample": [
+        "1016043",
+        "1039594",
+        "1039608",
+        "1039613",
+        "1039619",
+        "1039621",
+        "1039622",
+        "1039623",
+        "1041034",
+        "1073038",
+        "1093156",
+        "1094001"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Chhattisgarh",
+      "preferredCity": "Raipur",
+      "cityNameUsed": "Raipur,   Rajasthan",
+      "cityCode": "133672",
+      "hotelCodesSample": [
+        "1077874",
+        "1096715",
+        "1096718",
+        "1096725",
+        "1096728",
+        "1096731",
+        "1096744",
+        "1138620",
+        "1138623",
+        "1138624",
+        "1138626",
+        "1138627"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "preferredCity": "Daman",
+      "cityNameUsed": "Daman,   Daman and Diu",
+      "cityCode": "116035",
+      "hotelCodesSample": [
+        "1077881",
+        "1096815",
+        "1120159",
+        "1120160",
+        "1138680",
+        "1138681",
+        "1138682",
+        "1138683",
+        "1138691",
+        "1138694",
+        "1138697",
+        "1138698"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Delhi",
+      "preferredCity": "New Delhi",
+      "cityNameUsed": "New Delhi / Delhi,   DELHI",
+      "cityCode": "130443",
+      "hotelCodesSample": [
+        "1011662",
+        "1011663",
+        "1011664",
+        "1011665",
+        "1011670",
+        "1011671",
+        "1011672",
+        "1011673",
+        "1014715",
+        "1014919",
+        "1016321",
+        "1016351"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Goa",
+      "preferredCity": "Goa",
+      "cityNameUsed": "South Goa",
+      "cityCode": "153958",
+      "hotelCodesSample": [
+        "1018876",
+        "1032926",
+        "1047312",
+        "1053722",
+        "1082406",
+        "1085407",
+        "1085410",
+        "1085413",
+        "1089110",
+        "1093498",
+        "1098037",
+        "1098713"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "preferredCity": "Ahmedabad",
+      "cityNameUsed": "Ahmedabad,   Gujarat",
+      "cityCode": "100263",
+      "hotelCodesSample": [
+        "1016036",
+        "1032752",
+        "1039324",
+        "1039330",
+        "1039331",
+        "1039333",
+        "1039337",
+        "1039350",
+        "1039356",
+        "1039359",
+        "1093244",
+        "1093246"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Haryana",
+      "preferredCity": "Gurgaon",
+      "cityNameUsed": "Gurugram/Gurgaon,   Haryana",
+      "cityCode": "119513",
+      "hotelCodesSample": [
+        "1011660",
+        "1011661",
+        "1013127",
+        "1017794",
+        "1030711",
+        "1030785",
+        "1030787",
+        "1030789",
+        "1030790",
+        "1041030",
+        "1041032",
+        "1048462"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Himachal Pradesh",
+      "preferredCity": "Shimla",
+      "cityNameUsed": "Shimla,   Himachal Pradesh",
+      "cityCode": "138673",
+      "hotelCodesSample": [
+        "1017787",
+        "1050890",
+        "1050892",
+        "1064328",
+        "1064340",
+        "1064362",
+        "1064366",
+        "1064370",
+        "1064375",
+        "1091436",
+        "1091438",
+        "1091440"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "preferredCity": "Srinagar",
+      "cityNameUsed": "Srinagar,   Jammu and Kashmir",
+      "cityCode": "139456",
+      "hotelCodesSample": [
+        "1040883",
+        "1040884",
+        "1040885",
+        "1040904",
+        "1077448",
+        "1077454",
+        "1077457",
+        "1077459",
+        "1077508",
+        "1096267",
+        "1096273",
+        "1096275"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Jharkhand",
+      "preferredCity": "Ranchi",
+      "cityNameUsed": "Ranchi,   Jharkhand",
+      "cityCode": "133760",
+      "hotelCodesSample": [
+        "1041089",
+        "1041091",
+        "1078155",
+        "1078158",
+        "1140689",
+        "1140703",
+        "1140734",
+        "1140752",
+        "1140753",
+        "1140765",
+        "1140785",
+        "1140787"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "preferredCity": "Bangalore",
+      "cityNameUsed": "Bengaluru/Bangalore,   Karnataka",
+      "cityCode": "111124",
+      "hotelCodesSample": [
+        "1011646",
+        "1016337",
+        "1017792",
+        "1017793",
+        "1019269",
+        "1019410",
+        "1019721",
+        "1032293",
+        "1033600",
+        "1033602",
+        "1033607",
+        "1035089"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Kerala",
+      "preferredCity": "Kochi",
+      "cityNameUsed": "Kochi,   Kerala",
+      "cityCode": "101204",
+      "hotelCodesSample": [
+        "1011351",
+        "1022370",
+        "1033478",
+        "1033487",
+        "1033491",
+        "1047892",
+        "1047910",
+        "1050053",
+        "1056284",
+        "1056287",
+        "1056322",
+        "1056323"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Ladakh",
+      "preferredCity": "Leh",
+      "cityNameUsed": "Leh,   Jammu and Kashmir",
+      "cityCode": "125144",
+      "hotelCodesSample": [
+        "1067360",
+        "1067361",
+        "1067363",
+        "1067380",
+        "1067381",
+        "1090731",
+        "1092735",
+        "1092738",
+        "1092741",
+        "1092743",
+        "1092761",
+        "1092765"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Lakshadweep",
+      "preferredCity": "Kavaratti",
+      "cityNameUsed": "Kavaratti",
+      "cityCode": null,
+      "maxInventoryCount": 0,
+      "note": "City not found in CityList",
+      "attempts": []
+    },
+    {
+      "state": "Madhya Pradesh",
+      "preferredCity": "Indore",
+      "cityNameUsed": "Indore,   Madhya Pradesh",
+      "cityCode": "121726",
+      "hotelCodesSample": [
+        "1013074",
+        "1078339",
+        "1096650",
+        "1097290",
+        "1097300",
+        "1097302",
+        "1097304",
+        "1097306",
+        "1097312",
+        "1097314",
+        "1097318",
+        "1097320"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "preferredCity": "Mumbai",
+      "cityNameUsed": "Navi Mumbai,   Maharashtra",
+      "cityCode": "128734",
+      "hotelCodesSample": [
+        "1033910",
+        "1068772",
+        "1094088",
+        "1124424",
+        "1124436",
+        "1124532",
+        "1124537",
+        "1144002",
+        "1144003",
+        "1144005",
+        "1144275",
+        "1144278"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Manipur",
+      "preferredCity": "Imphal",
+      "cityNameUsed": "Imphal,   Manipur",
+      "cityCode": "122108",
+      "hotelCodesSample": [
+        "1518111",
+        "1518583",
+        "1665343",
+        "6187710"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Meghalaya",
+      "preferredCity": "Shillong",
+      "cityNameUsed": "Shillong,   Meghalaya",
+      "cityCode": "138670",
+      "hotelCodesSample": [
+        "1097535",
+        "1097536",
+        "1097571",
+        "1097574",
+        "1143773",
+        "1143779",
+        "1143781",
+        "1286691",
+        "1286711",
+        "1286713",
+        "1370703",
+        "1370730"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Mizoram",
+      "preferredCity": "Aizawl",
+      "cityNameUsed": "Aizawl,   Mizoram",
+      "cityCode": "100273",
+      "hotelCodesSample": [
+        "1737117",
+        "1888872"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Nagaland",
+      "preferredCity": "Kohima",
+      "cityNameUsed": "Kohima",
+      "cityCode": null,
+      "maxInventoryCount": 0,
+      "note": "City not found in CityList",
+      "attempts": []
+    },
+    {
+      "state": "Odisha",
+      "preferredCity": "Bhubaneswar",
+      "cityNameUsed": "Bhubaneswar,   Odisha",
+      "cityCode": "111558",
+      "hotelCodesSample": [
+        "1077516",
+        "1096330",
+        "1096333",
+        "1096337",
+        "1096342",
+        "1096345",
+        "1120124",
+        "1129004",
+        "1137076",
+        "1137085",
+        "1137086",
+        "1137089"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Puducherry",
+      "preferredCity": "Puducherry",
+      "cityNameUsed": "Puducherry/Pondicherry,   Tamil Nadu",
+      "cityCode": "132561",
+      "hotelCodesSample": [
+        "1075899",
+        "1075901",
+        "1095967",
+        "1095969",
+        "1095970",
+        "1095971",
+        "1095973",
+        "1095974",
+        "1095976",
+        "1095977",
+        "1095988",
+        "1095991"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Punjab",
+      "preferredCity": "Amritsar",
+      "cityNameUsed": "Amritsar,   Punjab",
+      "cityCode": "101129",
+      "hotelCodesSample": [
+        "1039361",
+        "1039375",
+        "1072444",
+        "1072445",
+        "1072446",
+        "1072447",
+        "1072448",
+        "1072450",
+        "1072452",
+        "1072453",
+        "1072454",
+        "1093444"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Rajasthan",
+      "preferredCity": "Jaipur",
+      "cityNameUsed": "Jaipur,   Rajasthan",
+      "cityCode": "122175",
+      "maxInventoryCount": 0,
+      "note": "TBOHotelCodeList did not return success",
+      "hotelCodeListStatus": {
+        "Code": 500,
+        "Description": "No Hotels Found"
+      },
+      "attempts": []
+    },
+    {
+      "state": "Sikkim",
+      "preferredCity": "Gangtok",
+      "cityNameUsed": "Gangtok,   Sikkim",
+      "cityCode": "119221",
+      "hotelCodesSample": [
+        "1075317",
+        "1075318",
+        "1075320",
+        "1075363",
+        "1095815",
+        "1095817",
+        "1095818",
+        "1095819",
+        "1095825",
+        "1095828",
+        "1095838",
+        "1095842"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 201,
+            "Description": "No Available rooms for given criteria"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "preferredCity": "Chennai",
+      "cityNameUsed": "Chennai,   Tamil Nadu",
+      "cityCode": "127343",
+      "hotelCodesSample": [
+        "1011647",
+        "1016054",
+        "1017789",
+        "1033380",
+        "1033383",
+        "1033395",
+        "1033398",
+        "1033409",
+        "1036379",
+        "1036382",
+        "1061585",
+        "1061632"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Telangana",
+      "preferredCity": "Hyderabad",
+      "cityNameUsed": "Hyderabad,   Andra Pradesh",
+      "cityCode": "145710",
+      "hotelCodesSample": [
+        "1032491",
+        "1038839",
+        "1038869",
+        "1038870",
+        "1038871",
+        "1038888",
+        "1038889",
+        "1038890",
+        "1038891",
+        "1070426",
+        "1070429",
+        "1070439"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Tripura",
+      "preferredCity": "Agartala",
+      "cityNameUsed": "Agartala,   Tripura",
+      "cityCode": "100667",
+      "hotelCodesSample": [
+        "1138266",
+        "1283835",
+        "1518107",
+        "1521493",
+        "1523963",
+        "1880551",
+        "1886750"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "preferredCity": "Lucknow",
+      "cityNameUsed": "Lucknow,   Uttar Pradesh",
+      "cityCode": "126666",
+      "hotelCodesSample": [
+        "1013100",
+        "1017790",
+        "1038894",
+        "1038897",
+        "1093013",
+        "1093014",
+        "1105273",
+        "1117282",
+        "1133034",
+        "1133054",
+        "1133056",
+        "1133058"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "Uttarakhand",
+      "preferredCity": "Dehradun",
+      "cityNameUsed": "Dehradun,   Uttarakhand",
+      "cityCode": "116164",
+      "hotelCodesSample": [
+        "1014846",
+        "1039761",
+        "1073623",
+        "1073665",
+        "1077871",
+        "1077872",
+        "1091321",
+        "1091471",
+        "1094350",
+        "1094358",
+        "1094360",
+        "1094362"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "preferredCity": "Kolkata",
+      "cityNameUsed": "Kolkata/Calcutta,   West Bengal",
+      "cityCode": "113128",
+      "hotelCodesSample": [
+        "1011650",
+        "1033494",
+        "1033503",
+        "1033505",
+        "1035267",
+        "1035287",
+        "1035305",
+        "1056565",
+        "1056569",
+        "1056571",
+        "1056582",
+        "1056615"
+      ],
+      "maxInventoryCount": 0,
+      "bestAttempt": null,
+      "attempts": [
+        {
+          "checkIn": "2026-03-06",
+          "checkOut": "2026-03-09",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-03-29",
+          "checkOut": "2026-04-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        },
+        {
+          "checkIn": "2026-04-28",
+          "checkOut": "2026-05-01",
+          "status": {
+            "Code": 200,
+            "Description": "Successful"
+          },
+          "inventoryCount": 0
+        }
+      ]
+    }
+  ]
+}
